@@ -90,15 +90,21 @@ The project follows the assignment's interpretation of Class 0 as approved or no
 
 ### Loan Amount Distribution
 
+![Loan Amount Distribution](distribution-of-loan-amounts.jpg)
+
 The distribution of loan amounts was positively skewed, with most borrowers requesting smaller to moderate loan amounts and fewer borrowers requesting larger amounts.
 
 This indicates that larger loan applications represent a smaller proportion of the dataset.
 
 ### Credit Score Distribution
 
+![Credit Score Distribution](distribution-of-credit-score.jpg)
+
 Credit scores were primarily concentrated between 600 and 700, with relatively fewer observations at the extreme ends of the distribution.
 
 ### Loan Status Distribution
+
+![Loan Status Distribution](distribution-of-loan-status.jpg)
 
 The dataset demonstrated class imbalance:
 
@@ -110,6 +116,8 @@ The dataset demonstrated class imbalance:
 This finding highlights the importance of evaluating classification performance beyond accuracy alone.
 
 ### Correlation Analysis
+
+![Correlation Analysis](correlation-matrix.jpg)
 
 | Feature | Correlation with Loan Status |
 |---|---:|
