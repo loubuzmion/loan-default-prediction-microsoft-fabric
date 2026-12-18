@@ -1,3 +1,5 @@
+<img width="2688" height="1512" alt="Gemini_Generated_Image_091386bb6547fa5e" src="https://github.com/user-attachments/assets/f750f92c-ff78-4526-943d-ac8a9f1cdaf1" />
+
 # Loan Default Prediction and Risk Analysis Using Machine Learning
 
 ### An End-to-End Data Analytics Project Using Python and Microsoft Fabric
