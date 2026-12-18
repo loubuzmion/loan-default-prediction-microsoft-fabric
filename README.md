@@ -179,7 +179,7 @@ Considering the class imbalance, particular attention was given to Class 1 recal
 
 ![Model Accuracy Comparison](model-accuracy-comparison.jpg)
 
-![Model Misclassification Comparison](.jpg)
+![Model Misclassification Comparison](model-misclassification-comparison.jpg)
 
 The final reported evaluation results were:
 
