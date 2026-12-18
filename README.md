@@ -175,6 +175,12 @@ Considering the class imbalance, particular attention was given to Class 1 recal
 
 ## Model Performance Comparison
 
+![Model Performance Comparison](model-performance.jpg)
+
+![Model Accuracy Comparison](model-accuracy-comparison.jpg)
+
+![Model Misclassification Comparison](.jpg)
+
 The final reported evaluation results were:
 
 | Metric | Logistic Regression | Random Forest | GBT Classifier |
