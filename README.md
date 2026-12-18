@@ -291,3 +291,11 @@ Data Analyst | Career Changer | Excel | SQL | BI | Python | Machine Learning
 With approximately a decade of experience in warehouse operations, I am transitioning into data analytics and developing practical skills in data analysis, business intelligence, machine learning and cloud-based analytics.
 
 This project demonstrates my ability to apply analytical techniques to business problems, interpret results and communicate actionable insights.
+
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?logo=apachespark&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-Classification-blue)
