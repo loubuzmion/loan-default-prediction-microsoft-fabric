@@ -268,9 +268,9 @@ Before real-world implementation, further validation, fairness assessment and co
 
 ## About the Author
 
-**Lou Louise Buzmion**
+**Lou Buzmion**
 
-Aspiring Data Analyst | Career Changer | Python | SQL | Microsoft Fabric | Machine Learning
+Data Analyst | Career Changer | Excel | SQL | BI | Python | Machine Learning
 
 With approximately a decade of experience in warehouse operations, I am transitioning into data analytics and developing practical skills in data analysis, business intelligence, machine learning and cloud-based analytics.
 
